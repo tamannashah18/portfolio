@@ -1,0 +1,63 @@
+export const productionProjects = [
+  {
+    id: 'karshan-ghela',
+    title: 'Karshan Ghela',
+    subtitle: 'Professional Business Website',
+    url: 'https://karshanghela.co.in',
+    displayUrl: 'karshanghela.co.in',
+    category: 'Business Website',
+    status: 'LIVE',
+    year: '2024',
+    color: '#6E44FF',
+    responsibilities: ['UI/UX Design', 'Frontend Development', 'Backend Integration', 'Production Deployment', 'Performance Optimization', 'Responsive Design'],
+    stats: ['Production Ready', 'Fully Responsive', 'Live Deployment'],
+    description: 'Designed, developed, and deployed a professional website for a real client. Handled the full product lifecycle from UI/UX design to production deployment and ongoing performance optimization.',
+    impact: 'Real client. Real users. Live on the internet.',
+  },
+  {
+    id: 'jd-export',
+    title: 'JD Export',
+    subtitle: 'Export & Business Platform',
+    url: 'https://jdexport.co.in',
+    displayUrl: 'jdexport.co.in',
+    category: 'Export & Business Platform',
+    status: 'LIVE',
+    year: '2024',
+    color: '#00E5FF',
+    responsibilities: ['Frontend Development', 'Business Branding Integration', 'Responsive Design', 'Deployment & Hosting', 'Production Maintenance'],
+    stats: ['Production Ready', 'Business Focused', 'Live Deployment'],
+    description: 'Developed and deployed a professional export business website with modern design, responsive architecture, and business-focused user experience for an active export company.',
+    impact: 'Serving real business users. Running right now.',
+  },
+];
+
+export const builtDeployedItems = [
+  {
+    name: 'Karshan Ghela',
+    url: 'https://karshanghela.co.in',
+    category: 'Business',
+    year: '2024',
+    color: '#6E44FF',
+  },
+  {
+    name: 'JD Export',
+    url: 'https://jdexport.co.in',
+    category: 'Export Platform',
+    year: '2024',
+    color: '#00E5FF',
+  },
+  {
+    name: 'Swift Deploy',
+    url: '#',
+    category: 'DevOps Tool',
+    year: '2025',
+    color: '#FF6EC7',
+  },
+  {
+    name: 'e-Yantra LMS',
+    url: 'https://eyic.e-yantra.org',
+    category: 'Education Platform',
+    year: '2026',
+    color: '#FFD93D',
+  },
+];
